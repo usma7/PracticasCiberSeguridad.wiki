@@ -2,6 +2,7 @@
 
 1.	Evidencias de Kali Linux 
 Nombre de host 
+
 1.	Actualización del sistema operativo
  
 2.	Instalación de Virtualbox Guest Aditions
