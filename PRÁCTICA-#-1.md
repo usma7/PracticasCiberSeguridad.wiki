@@ -1,7 +1,12 @@
 
 
 1.	Evidencias de Kali Linux 
+
 Nombre de host 
+
+
+![](https://user-images.githubusercontent.com/10338579/74094973-c9015600-4ab7-11ea-9d09-3fb693b3126e.png)
+
 
 1.	Actualización del sistema operativo
  
