@@ -16,7 +16,9 @@ Nombre de host
  
 ![](https://user-images.githubusercontent.com/10338579/74095035-eb47a380-4ab8-11ea-9002-83973cf75153.png)
 
-3.	Conectividad entre Kali y la tarjeta ROJA de smoothwall
+Conectividad entre Kali y la tarjeta ROJA de smoothwall
+
+![](https://user-images.githubusercontent.com/10338579/74111102-0d483100-4b60-11ea-9c42-9d8b1870d33e.png)
 
 ## 	Evidencias de Smoothwall 
 Imágenes de todo el proceso de instalación
@@ -45,6 +47,8 @@ Direccionamiento IP
  
 ![](https://user-images.githubusercontent.com/10338579/74095175-00253680-4abb-11ea-90a3-e33e5c0f8d3b.png)
 
+![](https://user-images.githubusercontent.com/10338579/74111142-5ac49e00-4b60-11ea-9653-6c8df61c83a0.png)
+
 ## Configuraciones realizadas en SmoothWall	
 
 ![](https://user-images.githubusercontent.com/10338579/74095196-3498f280-4abb-11ea-9f03-421df312177a.png)
@@ -53,7 +57,16 @@ Direccionamiento IP
 
 ![](https://user-images.githubusercontent.com/10338579/74095204-509c9400-4abb-11ea-9ea8-d3e1438e9a69.png)
 	   
+![](https://user-images.githubusercontent.com/10338579/74111189-ce66ab00-4b60-11ea-9e4b-de6d02ea0c48.png)
+
+![](https://user-images.githubusercontent.com/10338579/74111196-df172100-4b60-11ea-8c6c-a5ca88567820.png)
+
 ## Aplicaciones instaladas
+
+![](https://user-images.githubusercontent.com/10338579/74111221-1259b000-4b61-11ea-9007-159848cc3354.png)
+
+![](https://user-images.githubusercontent.com/10338579/74111227-27ceda00-4b61-11ea-8f99-669bf3f7b8c7.png)
+
 Instalación de VirtualBox Guest additions 
 
 ![](https://user-images.githubusercontent.com/10338579/74095220-8d688b00-4abb-11ea-8387-d6115b5586af.png)
@@ -63,3 +76,11 @@ Instalación
 
 ![](https://user-images.githubusercontent.com/10338579/74095224-b25cfe00-4abb-11ea-8b78-7414f550d35e.png)
 
+## Conectividad entre metasploitable y: 
+### Windows XP
+
+![](https://user-images.githubusercontent.com/10338579/74111306-b9d6e280-4b61-11ea-92fd-cde142702f6d.png)
+ 
+### SmoothWall
+
+![](https://user-images.githubusercontent.com/10338579/74111251-6795c180-4b61-11ea-9bb4-dbe761a89b77.png)
