@@ -1,4 +1,4 @@
-# INFORME PRACTICA # 1
+
 
 1.	Evidencias de Kali Linux 
 Nombre de host 
